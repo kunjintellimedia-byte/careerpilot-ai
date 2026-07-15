@@ -1,0 +1,56 @@
+skill,synonyms
+Python,python3|py|python programming|cpython
+JavaScript,js|javascript es6|vanilla js|ecmascript
+TypeScript,ts|typescript
+React,reactjs|react.js|react framework
+Node.js,nodejs|node js|node
+Vue.js,vuejs|vue js|vue
+Angular,angularjs|angular js
+HTML,html5|hypertext markup language
+CSS,css3|cascading style sheets|stylesheet
+SQL,structured query language|sql queries
+PostgreSQL,postgres|postgresql db
+MongoDB,mongo|mongodb nosql
+Docker,containerization|docker container
+Kubernetes,k8s|kubernetes cluster
+AWS,amazon web services|amazon aws
+GCP,google cloud platform|google cloud|gcp cloud
+Azure,microsoft azure|azure cloud
+Machine Learning,ml|machine learning algorithm|predictive modeling
+Deep Learning,dl|neural networks|deep neural network
+NLP,natural language processing|text processing|nlp
+TensorFlow,tensorflow2|tf|tensorflow keras
+PyTorch,pytorch|torch
+Scikit-learn,sklearn|scikit learn
+Pandas,pandas dataframe|pd
+NumPy,numpy|np|numerical python
+Matplotlib,matplotlib pyplot|plt
+Git,github|version control|git repository
+Linux,unix|linux os|ubuntu|centos
+Bash Scripting,bash|shell scripting|shell script
+REST API,restful api|rest api|restful service|api development
+Microservices,microservice architecture|micro services
+CI/CD,continuous integration|continuous delivery|continuous deployment|devops pipeline
+Terraform,infrastructure as code|iac|terraform cloud
+Ansible,ansible playbook|configuration management
+Networking,computer networks|network fundamentals|tcp/ip
+Ethical Hacking,penetration testing|pen test|security testing
+Cryptography,encryption|decryption|cryptographic algorithms
+Django,django framework|django rest framework|drf
+FastAPI,fast api|fastapi framework
+Spring Boot,spring framework|springboot|java spring
+Flutter,flutter dart|flutter sdk
+React Native,react-native|reactnative
+Kotlin,kotlin android|kotlin programming
+Swift,swift ios|swift programming
+Unity,unity3d|unity game engine
+Solidity,solidity smart contract|ethereum solidity
+Web3.js,web3|web3 javascript
+Statistics,statistical analysis|probability statistics|statistical methods
+Data Visualization,data viz|visualization|charts and graphs
+Feature Engineering,feature extraction|feature selection
+ETL,extract transform load|data pipeline|etl pipeline
+Apache Spark,spark|pyspark|apache pyspark
+Kafka,apache kafka|kafka streaming
+Redis,redis cache|redis database
+Selenium,selenium webdriver|browser automation

@@ -1,0 +1,31 @@
+title,provider,url,skill,level,cost_usd,validity_years
+AWS Certified Solutions Architect Associate,Amazon Web Services,https://aws.amazon.com/certification/certified-solutions-architect-associate/,AWS,Intermediate,300,3
+AWS Certified Cloud Practitioner,Amazon Web Services,https://aws.amazon.com/certification/certified-cloud-practitioner/,AWS,Beginner,100,3
+Google Associate Cloud Engineer,Google Cloud,https://cloud.google.com/certification/cloud-engineer,GCP,Intermediate,200,2
+Microsoft Azure Fundamentals AZ-900,Microsoft,https://learn.microsoft.com/en-us/certifications/azure-fundamentals/,Azure,Beginner,165,1
+Certified Kubernetes Administrator CKA,CNCF,https://www.cncf.io/certification/cka/,Kubernetes,Advanced,395,3
+Docker Certified Associate,Docker,https://training.mirantis.com/certification/dca-certification-exam/,Docker,Intermediate,195,2
+TensorFlow Developer Certificate,Google,https://www.tensorflow.org/certificate,TensorFlow,Intermediate,100,3
+Google Data Analytics Certificate,Google,https://grow.google/certificates/data-analytics/,Data Visualization,Beginner,294,3
+IBM Data Science Professional Certificate,IBM,https://www.coursera.org/professional-certificates/ibm-data-science,Machine Learning,Beginner,360,0
+Certified Ethical Hacker CEH,EC-Council,https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/,Ethical Hacking,Intermediate,950,3
+CompTIA Security+,CompTIA,https://www.comptia.org/certifications/security,Networking,Intermediate,370,3
+Certified Information Systems Security Professional CISSP,ISC2,https://www.isc2.org/Certifications/CISSP,Networking,Advanced,699,3
+Meta Frontend Developer Certificate,Meta,https://www.coursera.org/professional-certificates/meta-front-end-developer,React,Beginner,294,0
+Meta Backend Developer Certificate,Meta,https://www.coursera.org/professional-certificates/meta-back-end-developer,Django,Beginner,294,0
+Oracle Certified Associate Java SE,Oracle,https://education.oracle.com/java-se-8-programmer-i/pexam_1Z0-808,Java,Intermediate,245,0
+MongoDB Certified Developer,MongoDB,https://learn.mongodb.com/pages/mongodb-developer-certification,MongoDB,Intermediate,150,3
+Microsoft Certified Azure Developer Associate,Microsoft,https://learn.microsoft.com/en-us/certifications/azure-developer/,Azure,Intermediate,165,2
+Certified Data Professional CDP,DAMA,https://www.dama.org/cpages/cdfl,SQL,Advanced,350,3
+Tableau Desktop Specialist,Tableau,https://www.tableau.com/learn/certification/desktop-specialist,Data Visualization,Beginner,250,2
+Certified Scrum Master CSM,Scrum Alliance,https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster,CI/CD,Intermediate,500,2
+GitHub Actions Certification,GitHub,https://resources.github.com/learn/certifications/,CI/CD,Beginner,200,2
+HashiCorp Certified Terraform Associate,HashiCorp,https://www.hashicorp.com/certifications/terraform-associate,Terraform,Intermediate,70,2
+Flutter Certification,Google,https://developers.google.com/learn/certifications,Flutter,Intermediate,0,2
+Unity Certified User Programmer,Unity,https://unity.com/products/unity-certifications,Unity,Beginner,150,3
+Python Institute PCEP,Python Institute,https://pythoninstitute.org/pcep,Python,Beginner,59,0
+Certified Kubernetes Security Specialist CKS,CNCF,https://www.cncf.io/certification/cks/,Kubernetes,Advanced,395,2
+AWS Certified DevOps Engineer,Amazon Web Services,https://aws.amazon.com/certification/certified-devops-engineer-professional/,DevOps,Advanced,300,3
+Red Hat Certified Engineer RHCE,Red Hat,https://www.redhat.com/en/services/certification/rhce,Linux,Advanced,400,3
+Certified Blockchain Expert,Blockchain Council,https://www.blockchain-council.org/certifications/certified-blockchain-expert-cbe/,Solidity,Intermediate,149,2
+Data Science Professional IBM,IBM,https://www.coursera.org/professional-certificates/ibm-data-science,Data Wrangling,Intermediate,360,0

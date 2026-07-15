@@ -1,0 +1,31 @@
+title,description,tech_stack,difficulty,career,github_topic
+Personal Portfolio Website,Build a responsive portfolio website showcasing your projects and skills,HTML|CSS|JavaScript|React,Beginner,Frontend Developer,portfolio
+E-Commerce Platform,Full-featured e-commerce with cart, payment integration, and admin panel,React|Node.js|MongoDB|Stripe,Advanced,Full Stack Developer,ecommerce
+REST API with Authentication,Build a secure REST API with JWT authentication and CRUD operations,FastAPI|PostgreSQL|JWT|Docker,Intermediate,Backend Developer,rest-api
+Machine Learning Image Classifier,Train a CNN model to classify images using TensorFlow,Python|TensorFlow|Keras|OpenCV,Intermediate,AI/ML Engineer,machine-learning
+Movie Recommendation System,Collaborative filtering-based movie recommendation engine,Python|Scikit-learn|Pandas|Flask,Intermediate,Data Scientist,recommendation-system
+Real-time Chat Application,WebSocket-based chat app with rooms and authentication,React|Node.js|Socket.io|MongoDB,Intermediate,Full Stack Developer,chat-application
+Expense Tracker App,Mobile-friendly expense tracking with charts and categories,React Native|Firebase|Chart.js,Beginner,Mobile Developer,expense-tracker
+Stock Price Predictor,LSTM neural network for predicting stock prices,Python|TensorFlow|Pandas|Matplotlib,Advanced,AI/ML Engineer,stock-prediction
+COVID-19 Data Dashboard,Interactive dashboard visualizing COVID-19 statistics,React|D3.js|Python|FastAPI,Intermediate,Data Scientist,data-visualization
+Weather App with API,Real-time weather app using OpenWeatherMap API,React|JavaScript|CSS,Beginner,Frontend Developer,weather-app
+Todo App with Django,Full-stack todo application with user authentication,Python|Django|PostgreSQL|Bootstrap,Beginner,Backend Developer,todo-app
+Sentiment Analysis Tool,NLP tool to analyze sentiment from Twitter/text data,Python|NLTK|spaCy|Flask,Intermediate,AI/ML Engineer,sentiment-analysis
+Blog Platform,CMS-style blog platform with markdown support and SEO,Next.js|Node.js|MongoDB|Prisma,Intermediate,Full Stack Developer,blog-platform
+Network Security Scanner,Port scanner and vulnerability assessment tool,Python|Nmap|Scapy|Socket,Advanced,Cyber Security Engineer,security-scanner
+Cloud Storage App,Google Drive-like file storage with sharing,React|AWS S3|Node.js|PostgreSQL,Advanced,Cloud Engineer,cloud-storage
+Kubernetes Cluster Deployment,Deploy a microservices app on Kubernetes with Helm,Kubernetes|Docker|Helm|AWS EKS,Advanced,DevOps Engineer,kubernetes
+2D Platformer Game,Unity-based 2D platformer with physics and scoring,Unity|C#,Intermediate,Game Developer,game-unity
+Fitness Tracking App,Track workouts, calories, and health metrics,Flutter|Firebase|Dart,Intermediate,Mobile Developer,fitness-app
+Blockchain Voting System,Decentralized voting DApp using Ethereum,Solidity|Web3.js|React|Truffle,Advanced,Blockchain Developer,blockchain-voting
+Customer Churn Predictor,Predict customer churn using ML classification models,Python|Scikit-learn|Pandas|Streamlit,Intermediate,Data Scientist,churn-prediction
+ETL Pipeline with Airflow,Build automated data pipeline using Apache Airflow,Python|Airflow|PostgreSQL|Docker,Advanced,Data Engineer,data-pipeline
+Social Media Analytics,Analyze social media engagement and trends,Python|Pandas|Matplotlib|Tweepy,Intermediate,Data Scientist,social-analytics
+CI/CD Pipeline Setup,Implement full CI/CD with GitHub Actions and Docker,GitHub Actions|Docker|AWS|Python,Intermediate,DevOps Engineer,cicd-pipeline
+Smart Home Automation,IoT dashboard for smart home device control,Raspberry Pi|Python|MQTT|React,Advanced,Full Stack Developer,iot-smart-home
+Online Quiz Platform,Real-time quiz platform with leaderboard,React|Node.js|Socket.io|MongoDB,Intermediate,Full Stack Developer,quiz-platform
+Library Management System,Complete LMS with books, members, and borrowing,Python|Django|SQLite|Bootstrap,Beginner,Backend Developer,library-system
+Face Recognition Attendance,Attendance system using face recognition,Python|OpenCV|DeepFace|Flask,Advanced,AI/ML Engineer,face-recognition
+Crypto Price Tracker,Real-time cryptocurrency price tracker with alerts,React|WebSocket|CoinGecko API|Chart.js,Beginner,Frontend Developer,crypto-tracker
+Infrastructure as Code,Provision AWS infrastructure using Terraform,Terraform|AWS|Python|Ansible,Advanced,Cloud Engineer,infrastructure-code
+Text Summarizer,Automatic text summarization using NLP,Python|spaCy|Transformers|Flask,Advanced,AI/ML Engineer,text-summarizer

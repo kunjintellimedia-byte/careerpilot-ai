@@ -1,0 +1,164 @@
+career,skill,importance,category
+Backend Developer,Python,5,programming
+Backend Developer,Java,4,programming
+Backend Developer,Node.js,4,programming
+Backend Developer,FastAPI,4,framework
+Backend Developer,Django,4,framework
+Backend Developer,Spring Boot,4,framework
+Backend Developer,SQL,5,database
+Backend Developer,PostgreSQL,4,database
+Backend Developer,MySQL,4,database
+Backend Developer,MongoDB,3,database
+Backend Developer,Redis,3,database
+Backend Developer,REST API,5,concept
+Backend Developer,Docker,4,devops
+Backend Developer,Git,5,tool
+Backend Developer,Linux,3,os
+Backend Developer,Microservices,3,concept
+Backend Developer,Authentication,4,security
+Backend Developer,System Design,4,concept
+Frontend Developer,JavaScript,5,programming
+Frontend Developer,TypeScript,4,programming
+Frontend Developer,React,5,framework
+Frontend Developer,Vue.js,3,framework
+Frontend Developer,Angular,3,framework
+Frontend Developer,HTML,5,markup
+Frontend Developer,CSS,5,styling
+Frontend Developer,Tailwind CSS,4,styling
+Frontend Developer,Material UI,3,library
+Frontend Developer,Redux,4,state
+Frontend Developer,Webpack,3,tool
+Frontend Developer,Vite,3,tool
+Frontend Developer,Git,5,tool
+Frontend Developer,Responsive Design,4,concept
+Frontend Developer,REST API,4,concept
+Frontend Developer,Performance Optimization,3,concept
+Full Stack Developer,Python,4,programming
+Full Stack Developer,JavaScript,5,programming
+Full Stack Developer,React,5,framework
+Full Stack Developer,Node.js,4,framework
+Full Stack Developer,SQL,4,database
+Full Stack Developer,MongoDB,3,database
+Full Stack Developer,Docker,3,devops
+Full Stack Developer,Git,5,tool
+Full Stack Developer,REST API,5,concept
+Full Stack Developer,HTML,5,markup
+Full Stack Developer,CSS,4,styling
+Full Stack Developer,System Design,3,concept
+AI/ML Engineer,Python,5,programming
+AI/ML Engineer,TensorFlow,4,framework
+AI/ML Engineer,PyTorch,4,framework
+AI/ML Engineer,Scikit-learn,5,library
+AI/ML Engineer,Pandas,5,library
+AI/ML Engineer,NumPy,5,library
+AI/ML Engineer,Machine Learning,5,concept
+AI/ML Engineer,Deep Learning,4,concept
+AI/ML Engineer,NLP,4,concept
+AI/ML Engineer,Statistics,5,math
+AI/ML Engineer,Linear Algebra,4,math
+AI/ML Engineer,Data Visualization,4,tool
+AI/ML Engineer,Jupyter,4,tool
+AI/ML Engineer,Git,4,tool
+AI/ML Engineer,SQL,3,database
+AI/ML Engineer,Computer Vision,3,concept
+Data Scientist,Python,5,programming
+Data Scientist,R,3,programming
+Data Scientist,SQL,5,database
+Data Scientist,Pandas,5,library
+Data Scientist,NumPy,5,library
+Data Scientist,Matplotlib,4,library
+Data Scientist,Seaborn,4,library
+Data Scientist,Statistics,5,math
+Data Scientist,Machine Learning,5,concept
+Data Scientist,Data Wrangling,5,concept
+Data Scientist,Feature Engineering,4,concept
+Data Scientist,Power BI,3,tool
+Data Scientist,Tableau,3,tool
+Data Scientist,Jupyter,5,tool
+Data Scientist,Git,4,tool
+Data Scientist,Excel,4,tool
+Data Engineer,Python,5,programming
+Data Engineer,SQL,5,database
+Data Engineer,Apache Spark,4,framework
+Data Engineer,Kafka,4,tool
+Data Engineer,Airflow,4,tool
+Data Engineer,AWS,4,cloud
+Data Engineer,GCP,3,cloud
+Data Engineer,Hadoop,3,framework
+Data Engineer,ETL,5,concept
+Data Engineer,Data Warehousing,5,concept
+Data Engineer,PostgreSQL,4,database
+Data Engineer,Docker,4,devops
+Data Engineer,Git,5,tool
+Cyber Security Engineer,Networking,5,concept
+Cyber Security Engineer,Linux,5,os
+Cyber Security Engineer,Python,4,programming
+Cyber Security Engineer,Bash Scripting,4,programming
+Cyber Security Engineer,Ethical Hacking,5,concept
+Cyber Security Engineer,Penetration Testing,4,concept
+Cyber Security Engineer,Cryptography,4,concept
+Cyber Security Engineer,Firewalls,4,concept
+Cyber Security Engineer,SIEM,3,tool
+Cyber Security Engineer,OWASP,4,concept
+Cyber Security Engineer,Kali Linux,4,tool
+Cyber Security Engineer,Wireshark,4,tool
+Cyber Security Engineer,Metasploit,3,tool
+Cyber Security Engineer,Incident Response,4,concept
+Cloud Engineer,AWS,5,cloud
+Cloud Engineer,Azure,4,cloud
+Cloud Engineer,GCP,4,cloud
+Cloud Engineer,Docker,5,devops
+Cloud Engineer,Kubernetes,5,devops
+Cloud Engineer,Terraform,4,devops
+Cloud Engineer,Linux,5,os
+Cloud Engineer,Python,4,programming
+Cloud Engineer,Bash Scripting,4,programming
+Cloud Engineer,Networking,4,concept
+Cloud Engineer,CI/CD,4,devops
+Cloud Engineer,Git,5,tool
+Cloud Engineer,Monitoring,3,tool
+DevOps Engineer,Docker,5,devops
+DevOps Engineer,Kubernetes,5,devops
+DevOps Engineer,Jenkins,4,tool
+DevOps Engineer,GitHub Actions,4,tool
+DevOps Engineer,Terraform,4,devops
+DevOps Engineer,Ansible,4,tool
+DevOps Engineer,Linux,5,os
+DevOps Engineer,Python,4,programming
+DevOps Engineer,Bash Scripting,5,programming
+DevOps Engineer,CI/CD,5,concept
+DevOps Engineer,AWS,4,cloud
+DevOps Engineer,Monitoring,4,tool
+DevOps Engineer,Git,5,tool
+Mobile Developer,Flutter,4,framework
+Mobile Developer,React Native,4,framework
+Mobile Developer,Kotlin,4,programming
+Mobile Developer,Swift,3,programming
+Mobile Developer,Dart,4,programming
+Mobile Developer,Java,3,programming
+Mobile Developer,REST API,5,concept
+Mobile Developer,Git,5,tool
+Mobile Developer,Android Studio,4,tool
+Mobile Developer,Firebase,4,tool
+Mobile Developer,UI/UX Design,3,design
+Mobile Developer,App Store Deployment,3,concept
+Game Developer,Unity,5,tool
+Game Developer,C#,5,programming
+Game Developer,Unreal Engine,4,tool
+Game Developer,C++,4,programming
+Game Developer,3D Modeling,3,design
+Game Developer,Physics Simulation,4,concept
+Game Developer,Game Design,5,concept
+Game Developer,Python,3,programming
+Game Developer,Git,4,tool
+Game Developer,OpenGL,3,concept
+Blockchain Developer,Solidity,5,programming
+Blockchain Developer,Ethereum,5,concept
+Blockchain Developer,Web3.js,4,library
+Blockchain Developer,Smart Contracts,5,concept
+Blockchain Developer,JavaScript,4,programming
+Blockchain Developer,Cryptography,4,concept
+Blockchain Developer,Truffle,3,tool
+Blockchain Developer,IPFS,3,concept
+Blockchain Developer,DeFi,3,concept
+Blockchain Developer,Git,4,tool

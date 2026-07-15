@@ -1,0 +1,51 @@
+skill,title,platform,url,duration_hours,level,is_free
+Python,Python for Everybody,Coursera,https://www.coursera.org/specializations/python,60,Beginner,false
+Python,Complete Python Bootcamp,Udemy,https://www.udemy.com/course/complete-python-bootcamp/,22,Beginner,false
+Python,Python Tutorial,W3Schools,https://www.w3schools.com/python/,10,Beginner,true
+Python,Automate the Boring Stuff with Python,FreeCodeCamp,https://automatetheboringstuff.com/,15,Beginner,true
+JavaScript,JavaScript Algorithms and Data Structures,FreeCodeCamp,https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/,300,Beginner,true
+JavaScript,The Modern JavaScript Tutorial,JavaScript.info,https://javascript.info/,40,Beginner,true
+JavaScript,Complete JavaScript Course 2024,Udemy,https://www.udemy.com/course/the-complete-javascript-course/,69,Beginner,false
+React,React - The Complete Guide 2024,Udemy,https://www.udemy.com/course/react-the-complete-guide-incl-redux/,68,Intermediate,false
+React,Full Stack Open,University of Helsinki,https://fullstackopen.com/en/,131,Intermediate,true
+React,React Official Docs,React,https://react.dev/learn,20,Beginner,true
+Machine Learning,Machine Learning Specialization,Coursera,https://www.coursera.org/specializations/machine-learning-introduction,90,Intermediate,false
+Machine Learning,Machine Learning with Python,IBM,https://www.coursera.org/learn/machine-learning-with-python,25,Intermediate,false
+Machine Learning,Intro to Machine Learning,Kaggle,https://www.kaggle.com/learn/intro-to-machine-learning,3,Beginner,true
+Deep Learning,Deep Learning Specialization,Coursera,https://www.coursera.org/specializations/deep-learning,120,Advanced,false
+Deep Learning,Fast.ai - Practical Deep Learning,Fast.ai,https://course.fast.ai/,96,Intermediate,true
+SQL,SQL for Data Science,Coursera,https://www.coursera.org/learn/sql-for-data-science,20,Beginner,false
+SQL,SQLZoo,SQLZoo,https://sqlzoo.net/,10,Beginner,true
+SQL,Mode SQL Tutorial,Mode Analytics,https://mode.com/sql-tutorial/,8,Beginner,true
+Docker,Docker Mastery,Udemy,https://www.udemy.com/course/docker-mastery/,19,Intermediate,false
+Docker,Docker Official Get Started,Docker,https://docs.docker.com/get-started/,5,Beginner,true
+Kubernetes,Kubernetes for Beginners,KodeKloud,https://kodekloud.com/courses/kubernetes-for-the-absolute-beginners-hands-on/,8,Beginner,false
+AWS,AWS Certified Cloud Practitioner,AWS,https://aws.amazon.com/certification/certified-cloud-practitioner/,20,Beginner,false
+AWS,AWS Free Tier Tutorials,AWS,https://aws.amazon.com/getting-started/,15,Beginner,true
+Git,Git and GitHub for Beginners,FreeCodeCamp,https://www.youtube.com/watch?v=RGOj5yH7evk,1,Beginner,true
+Git,Pro Git Book,Git SCM,https://git-scm.com/book/en/v2,10,Beginner,true
+TensorFlow,TensorFlow Developer Certificate,Coursera,https://www.coursera.org/professional-certificates/tensorflow-in-practice,80,Intermediate,false
+TensorFlow,TensorFlow Official Tutorials,TensorFlow,https://www.tensorflow.org/tutorials,20,Intermediate,true
+Node.js,The Complete Node.js Developer Course,Udemy,https://www.udemy.com/course/the-complete-nodejs-developer-course-2/,34,Intermediate,false
+Node.js,Node.js Official Docs,Node.js,https://nodejs.org/en/docs/guides,15,Beginner,true
+Django,Django for Beginners,William Vincent,https://djangoforbeginners.com/,8,Beginner,false
+FastAPI,FastAPI Official Tutorial,FastAPI,https://fastapi.tiangolo.com/tutorial/,10,Beginner,true
+TypeScript,TypeScript Handbook,Microsoft,https://www.typescriptlang.org/docs/handbook/,12,Intermediate,true
+TypeScript,Understanding TypeScript,Udemy,https://www.udemy.com/course/understanding-typescript/,22,Intermediate,false
+Data Visualization,Data Visualization with Python,IBM,https://www.coursera.org/learn/python-for-data-visualization,15,Beginner,false
+Statistics,Statistics with Python Specialization,Coursera,https://www.coursera.org/specializations/statistics-with-python,60,Intermediate,false
+Networking,Computer Networking: A Top-Down Approach,Coursera,https://www.coursera.org/learn/computer-networking,36,Intermediate,false
+Linux,Linux Command Line Basics,Udacity,https://www.udacity.com/course/linux-command-line-basics--ud595,5,Beginner,true
+Linux,Linux for Beginners,LinkedIn Learning,https://www.linkedin.com/learning/linux-essential-training,8,Beginner,false
+Ethical Hacking,Ethical Hacking Course,EC-Council,https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/,40,Intermediate,false
+Ethical Hacking,TryHackMe,TryHackMe,https://tryhackme.com/,50,Beginner,true
+Flutter,Flutter & Dart - The Complete Guide,Udemy,https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/,42,Beginner,false
+Flutter,Flutter Official Codelabs,Google,https://flutter.dev/learn,10,Beginner,true
+Unity,Complete C# Unity Game Developer 3D,Udemy,https://www.udemy.com/course/unitycourse2/,27,Beginner,false
+Solidity,Ethereum and Solidity: The Complete Developer's Guide,Udemy,https://www.udemy.com/course/ethereum-and-solidity-the-complete-developers-guide/,24,Intermediate,false
+Pandas,Pandas Kaggle Course,Kaggle,https://www.kaggle.com/learn/pandas,4,Beginner,true
+Scikit-learn,Scikit-learn Tutorials,Scikit-learn,https://scikit-learn.org/stable/tutorial/index.html,8,Intermediate,true
+NLP,Natural Language Processing Specialization,Coursera,https://www.coursera.org/specializations/natural-language-processing,96,Advanced,false
+NLP,NLTK Book,NLTK,https://www.nltk.org/book/,15,Intermediate,true
+CI/CD,DevOps Foundations,LinkedIn Learning,https://www.linkedin.com/learning/devops-foundations,6,Beginner,false
+REST API,REST API Design and Development,Udemy,https://www.udemy.com/course/rest-api/,5,Beginner,false
